@@ -1,0 +1,22 @@
+{
+  "name": "dsh-compaction-companion",
+  "version": "0.1.0",
+  "description": "Companion for DSH context compaction: a configurable summary instruction and pressure checks calibrated against measured token usage. Public hooks only, no host patching; when it is not loaded or fails, the host behaves exactly as without it.",
+  "main": "index.cjs",
+  "type": "commonjs",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dearbld/dsh-compaction-companion.git"
+  },
+  "keywords": ["dsh", "cordis", "plugin", "compaction", "context", "summary", "tokens"],
+  "engines": { "node": ">=18" },
+  "files": ["index.cjs", "flag.cjs", "prompt.cjs", "pressure.cjs", "README.md", "LICENSE"],
+  "exports": {
+    ".": "./index.cjs",
+    "./package.json": "./package.json"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh": ">=0.3.0-rc.4"
+  }
+}
