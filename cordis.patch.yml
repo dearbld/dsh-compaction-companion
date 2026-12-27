@@ -1,0 +1,7 @@
+# Bundle mount declaration for dsh-compaction-companion.
+# The DSH plugin loader applies this insert when the package is listed in the
+# profile's bundles. No configuration is required here; all runtime options
+# come from environment variables, the flag file or the plugin config (see README).
+- insert:
+    - id: dsh-compaction-companion
+      name: "dsh-compaction-companion"

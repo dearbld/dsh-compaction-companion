@@ -11,7 +11,12 @@
   },
   "keywords": ["dsh", "cordis", "plugin", "compaction", "context", "summary", "tokens"],
   "engines": { "node": ">=18" },
-  "files": ["index.cjs", "flag.cjs", "prompt.cjs", "pressure.cjs", "README.md", "LICENSE"],
+  "files": ["index.cjs", "flag.cjs", "prompt.cjs", "pressure.cjs", "cordis.patch.yml", "README.md", "LICENSE"],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
   "exports": {
     ".": "./index.cjs",
     "./package.json": "./package.json"
