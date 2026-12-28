@@ -39,7 +39,7 @@ This package is not on npm yet; use the source install above. The command will w
 
 `--profile <name>` picks the profile; `dsh plugin` forwards the remaining arguments to pnpm in that profile directory.
 
-The package ships no bundle patch of its own, so mount it in the profile's own patch layer, `~/.dsh/profiles/<profile>/cordis.patch.yml`:
+The package ships its own bundle patch (`dsh.bundle.patch` → `cordis.patch.yml`), so installing it activates the plugin without editing your profile. Only if you deselect the bundle, mount it in the profile's own patch layer, `~/.dsh/profiles/<profile>/cordis.patch.yml`:
 
 ```yaml
 - insert:
@@ -47,7 +47,7 @@ The package ships no bundle patch of its own, so mount it in the profile's own p
       name: dsh-compaction-companion
 ```
 
-Restart the profile. To uninstall, remove that entry and the dependency.
+Restart the profile after a manual mount. To uninstall, remove the dependency (and that entry, if you added one).
 
 ## Configuration
 
