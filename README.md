@@ -21,9 +21,21 @@ Region selection, summarization and commit are the host engine's own code, and t
 
 ## Install
 
+### From source (currently available)
+
+```bash
+dsh plugin --profile web add git+https://github.com/dearbld/dsh-compaction-companion.git
+```
+
+The spec is the GitHub repository address. DSH runs pnpm in the profile directory to fetch the package from git and checks the package's bundle declaration.
+
+### From npm (not yet published)
+
 ```bash
 dsh plugin --profile web add dsh-compaction-companion
 ```
+
+This package is not on npm yet; use the source install above. The command will work once the package is published to the npm registry.
 
 `--profile <name>` picks the profile; `dsh plugin` forwards the remaining arguments to pnpm in that profile directory.
 
